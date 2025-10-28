@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONG Esperança Viva - Sobre Nós</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+ <div class="container">
+  <h1 class="logo"><a href="#home">Esperança Viva</a></h1>
+  <ul class="menu">
+   <li><a href="#sobre">Sobre</a></li>
+   <li><a href="#projetos">Projetos</a></li>  <li><a href="#contato">Contato</a></li>
+  </ul>
+ </div>
+</nav>
+
+<header id="home" class="hero">
+ <div class="hero-content container">
+  <h2>Cultivando <span class="esperanca-highlight">Esperança</span>, Colhemos Futuro.</h2>
+  <p>Junte-se a nós para transformar vidas através da solidariedade, educação e sustentabilidade.</p>
+  <a href="#projetos" class="btn-primary">Conheça Nossos Projetos</a>
+ </div>
+</header>
+
+<main> <div class="container">
+ <section id="sobre" class="secao sobre-nos">
+  <h2>Sobre <span class="highlight">Nós</span></h2>
+ <p>Nossa história é tecida com a paixão e o esforço de pessoas que acreditam no poder da transformação social. Desde a fundação, investimos em educação e desenvolvimento comunitário para garantir um futuro de dignidade e oportunidades.</p>
+ <a href="#" class="btn-secondary" style="margin: var(--space-3) auto;">Saiba Mais</a>   </section>
+
+ <section id="projetos" class="secao areas-atuacao">
+ <h2>Nossas <span class="highlight">Áreas</span> de Atuação</h2>
+ <div class="grid-cards">
+ <div class="card" data-title="Educação Transformadora" data-text="Foco no desenvolvimento integral de crianças e jovens, oferecendo cursos e reforço escolar.">
+ <img src="https://via.placeholder.com/300x200?text=Educação" alt="Educação">
+ <h3>Educação</h3>
+<p>Ensino de qualidade e programas de capacitação para jovens e adultos.</p>
+ </div>
+ <div class="card" data-title="Saúde Comunitária" data-text="Promoção de bem-estar através de campanhas de saúde e apoio psicológico nas comunidades.">
+ <img src="https://via.placeholder.com/300x200?text=Saúde" alt="Saúde">
+ <h3>Saúde</h3>
+ <p>Mutirões de atendimento e fornecimento de recursos básicos de saúde.</p>
+ </div>
+ <div class="card" data-title="Sustentabilidade Ambiental" data-text="Projetos de reflorestamento, reciclagem e conscientização ecológica para um planeta melhor.">
+ <img src="https://via.placeholder.com/300x200?text=Sustentabilidade" alt="Sustentabilidade">
+ <h3>Sustentabilidade</h3>
+ <p>Iniciativas de reciclagem e hortas comunitárias em áreas urbanas.</p>
+ </div>
+ </div>
+ </section>
+
+<section id="contato" class="secao contato">
+ <h2>Entre em <span class="highlight">Contato</span></h2>
+<form id="formContato">
+ <input type="text" id="nome" placeholder="Seu Nome" required>
+<input type="email" id="email" placeholder="Seu Email" required>
+ <textarea id="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+ <button type="submit" class="btn-primary">Enviar Mensagem</button>
+ </form>
+ </section>
+
+ </div>
+</main>
+
+<footer>
+ <div class="container">
+ <p>&copy; 2025 ONG Esperança Viva — Todos os direitos reservados. | Feito com <span style="color: var(--danger);">&hearts;</span></p>
+ </div>
+</footer>
+
+<div id="modal" class="modal">
+ <div class="modal-content">
+ <span class="close">&times;</span>
+ <h3 id="modal-title">Título do Card</h3>
+ <p id="modal-text">Conteúdo detalhado do card selecionado aparecerá aqui.</p>
+ <a href="#" class="btn-secondary" style="margin-top: var(--space-2);">Ver Detalhes</a>
+ </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
